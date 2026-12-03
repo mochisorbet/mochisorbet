@@ -29,8 +29,9 @@
 | 2026.11.28 | langchain从入门到实战-memory | 2h45min |
 | 2026.11.29 | langchain从入门到实战-tools | 8h49min |
 | 2026.11.30 | langchain从入门到实战-tools | 4h50min |
-| 2026.12.01 | arg从入门到实战 | 4h46min |
+| 2026.12.01 | rag从入门到实战 | 4h46min |
 | 2026.12.02 | ragas从零开始为你的rag系统打分 | 6h20min |
+| 2026.12.03 | rag从入门到实战-扩展窗口 | 7h20min |
 
 ## 🌷 2.a head chef
 
