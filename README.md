@@ -37,6 +37,7 @@
 | 2026.12.06 | rag从入门到实战-graphrag | 5hh53min |
 | 2026.12.07 | langgraph从入门到实战 | 6h31min |
 | 2026.12.08 | langgraph从入门到实战 | 3h49min |
+| 2026.12.09 | langgraph从入门到实战 | 10h42min |
 
 ## 🌷 2.a head chef
 
