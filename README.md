@@ -39,6 +39,7 @@
 | 2026.12.08 | langgraph从入门到实战 | 3h49min |
 | 2026.12.09 | langgraph从入门到实战 | 10h42min |
 | 2026.12.10 | rag从入门到实战 | 8h31min |
+| 2026.12.11 | deep agent & agent测评从入门到实战 | 8h05min |
 
 ## 🌷 2.a head chef
 
