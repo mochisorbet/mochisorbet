@@ -41,6 +41,7 @@
 | 2026.12.10 | rag从入门到实战 | 8h31min |
 | 2026.12.11 | deep agent & agent测评从入门到实战 | 8h05min |
 | 2026.12.12 | agent测评从入门到实战 | 2h39min |
+| 2026.12.23 | agent测评从入门到实战、claudecode初体验、知行项目第一章 | 8h36min |
 
 ## 🌷 2.a head chef
 
