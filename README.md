@@ -34,7 +34,7 @@
 | 2026.12.03 | rag从入门到实战-扩展窗口 | 7h20min |
 | 2026.12.04 | rag从入门到实战-预检索 | 2h39min |
 | 2026.12.05 | rag从入门到实战-advancedrag | 3h16min |
-| 2026.12.06 | rag从入门到实战-graphrag | 5hh53min |
+| 2026.12.06 | rag从入门到实战-graphrag | 5h53min |
 | 2026.12.07 | langgraph从入门到实战 | 6h31min |
 | 2026.12.08 | langgraph从入门到实战 | 3h49min |
 | 2026.12.09 | langgraph从入门到实战 | 10h42min |
